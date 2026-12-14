@@ -1,0 +1,41 @@
+GEOINTEL FORENSIC SUMMARY
+==============================
+Evidence file: C:\Users\ashmi\OneDrive\Desktop\GeoIntel_VSCode_Project\GeoIntel_VSCode\sample_logs.csv
+Total events: 6
+Distinct IP strings: 5
+Invalid timestamps: 0
+
+Lookup statuses:
+status
+Success          4
+Non-public IP    1
+Invalid IP       1
+
+Country counts:
+country
+United States    3
+Unknown          2
+Australia        1
+
+Network counts:
+network
+Google LLC                        2
+Unknown                           2
+Apnic Research And Development    1
+Quad9                             1
+
+Event types:
+event
+failed_login       5
+blocked_request    1
+
+SHA-256 before analysis: baa69bf575e373ffc9867eea1d69f620b9e789cd8b12c3c8c969ad02ac70b4f2
+SHA-256 after analysis:  baa69bf575e373ffc9867eea1d69f620b9e789cd8b12c3c8c969ad02ac70b4f2
+Hashes match: True
+
+Limitations:
+- IP geolocation is approximate and may be inaccurate.
+- An IP address does not identify a specific person.
+- VPNs, proxies and shared networks can obscure origin.
+- Sample events are synthetic; API results may be unavailable.
+- This tool does not determine whether an IP is malicious.
