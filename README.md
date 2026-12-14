@@ -1,6 +1,5 @@
 # GeoIntel-IP-Threat-Lookup
 IP Address Geolocation and Threat Intelligence 
-# GeoIntel – IP Threat Lookup
 
 ## 1. Project Overview
 GeoIntel is a Python-based IP geolocation and threat lookup tool. It analyses IP addresses from log files, retrieves geographical and network information, and generates visual summaries and forensic reports.
